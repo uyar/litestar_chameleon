@@ -41,14 +41,14 @@ typing = [
     "mypy>=2.3.0",
 ]
 style = [
-    "ruff>=0.15.21",
+    "ruff>=0.16.1",
 ]
 dev = [
     {include-group = "test"},
     {include-group = "typing"},
     {include-group = "style"},
     "litestar>=2.24.0",
-    "tox-uv>=1.35.2",
+    "tox-uv>=1.36.0",
 ]
 
 [project.urls]
@@ -103,5 +103,5 @@ commands =
 """
 
 [build-system]
-requires = ["uv_build>=0.11.28,<0.12"]
+requires = ["uv_build>=0.12.1,<0.13"]
 build-backend = "uv_build"
